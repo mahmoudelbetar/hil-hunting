@@ -1,0 +1,31 @@
+{
+  "name": "hil-tools",
+  "owner": {
+    "name": "hil-browser"
+  },
+  "metadata": {
+    "description": "Portable human-in-the-loop browser harness for Claude Code (Burp + Caido backends).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hil-browser",
+      "source": "./",
+      "description": "Human-in-the-loop browser harness for authorized engagements: visible Chromium over CDP with Burp or Caido capture, prerequisite-bootstrapping installer, isolated per-backend configs/profiles/ports, and agent skill/commands.",
+      "version": "1.0.0",
+      "author": {
+        "name": "hil-browser"
+      },
+      "category": "security",
+      "tags": [
+        "security",
+        "bug-bounty",
+        "pentest",
+        "burp",
+        "caido",
+        "browser",
+        "human-in-the-loop"
+      ]
+    }
+  ]
+}

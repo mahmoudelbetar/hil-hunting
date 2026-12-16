@@ -1,0 +1,21 @@
+{
+  "name": "hil-browser",
+  "version": "1.0.0",
+  "description": "Human-in-the-loop (HIL) browser harness for Claude Code — drive a visible Chromium over CDP while every request is captured by Burp or Caido. Includes both isolated backends, a portable installer with prerequisite bootstrap, auto-loading skill, and slash commands for engagement setup and operation.",
+  "author": {
+    "name": "hil-browser"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "bug-bounty",
+    "burp",
+    "caido",
+    "browser",
+    "human-in-the-loop",
+    "cdp",
+    "otp",
+    "captcha",
+    "handoff"
+  ]
+}
